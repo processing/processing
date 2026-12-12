@@ -833,7 +833,7 @@ public class PGraphicsFX2D extends PGraphics {
     float sweep = stop - start;
 
     // The defaults, before 2.0b7, were to stroke as Arc2D.OPEN, and then fill
-    // using Arc2D.PIE. That's a little wonky, but it's here for compatability.
+    // using Arc2D.PIE. That's a little wonky, but it's here for compatibility.
     ArcType fillMode = ArcType.ROUND;  // Arc2D.PIE
     ArcType strokeMode = ArcType.OPEN;
 
